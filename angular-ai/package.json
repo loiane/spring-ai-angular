@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@angular/build": "^22.3.0",
-    "@angular/cli": "^22.3.0",
+    "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^22.3.2",
     "@playwright/test": "^1.65.1",
     "@types/marked": "^5.0.2",
